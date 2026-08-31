@@ -5,6 +5,8 @@ faceted crystal and a drifting starfield behind a clean content layout.
 
 **Live:** _add your Render URL here after deploying_
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Nishikant090/portfolio-3d)
+
 ## Stack
 
 | | |
