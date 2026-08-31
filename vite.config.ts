@@ -5,6 +5,7 @@ import { defineConfig } from "vite";
 export default defineConfig({
   plugins: [react()],
   build: {
-    chunkSizeWarningLimit: 900,
+    // three.js is inherently large; it's isolated in its own lazy-loaded chunk.
+    chunkSizeWarningLimit: 1100,
   },
 });
